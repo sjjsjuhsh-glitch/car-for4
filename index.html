@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <title>🚗 لعبة السباق</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="startMenu">
+    <h1>👋 أهلًا بكم في لعبتنا الجميلة</h1>
+    <div id="startBtn">🚀 ابدأ</div>
+  </div>
+  <div id="msg">💥 اصطدمت! 🔄 اضغط لإرجاع السيارة للبداية</div>
+  <div id="controls">
+    <div class="ctrl-btn" id="btnLeft">⬅️</div>
+    <div class="ctrl-btn" id="btnUp">⬆️</div>
+    <div class="ctrl-btn" id="btnDown">⬇️</div>
+    <div class="ctrl-btn" id="btnRight">➡️</div>
+  </div>
+  <div id="speedometer">Speed: 0</div>
+
+  <audio id="engineSound" src="engine.mp3" loop></audio>
+  <audio id="rainSound" src="rain.mp3" loop></audio>
+
+  <script src="three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
